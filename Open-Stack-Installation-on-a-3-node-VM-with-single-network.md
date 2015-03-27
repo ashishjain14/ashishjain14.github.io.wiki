@@ -11,19 +11,25 @@ I have used Ubuntu 14.04 with 8 GB RAM for that. My physical router distributes 
 * RAM - 1 GB
 * HDD - 8 GB
 * CPU - 1 
-* Network Adapter - 1
+* Network Adapter - 1 nos
 
 **VM2**
 * HostName - openstacknetwork
 * RAM - 512 MB
 * HDD - 8 GB
 * CPU - 1 
-* Network Adapter - 3
+* Network Adapter - 3 nos
 
 **VM3**
 * HostName - openstackcompute
 * RAM - 4 GB
 * HDD - 8 GB
 * CPU - 1 
-* Network Adapter - 2
+* Network Adapter - 2 nos
+
+Once your VM is up and running setup static IP addresses for all the adapter in each of the VM except eth2 in openstacknetwork host. Here is how you can go about it
+
+**Openstackcontroller node**
+
+Modify /etc/network/interfaces as follows:
 
